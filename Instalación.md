@@ -4,7 +4,7 @@ Instalación en Linux (Debian):
 
 `wget -c https://github.com/Interpol-Giematic/interpol/blob/master/giematic/usr/share/maxima/5.35.1/share/giematic/interpol_giematic.mac`
 
-- Es necesario tener instalado Maxima 5.35.1 :+1: 
+- Es necesario tener instalado Maxima 5.35.1: 
 
 `apt-get install maxima`
 
