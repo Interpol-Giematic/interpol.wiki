@@ -6,7 +6,7 @@ Instalación en Linux (Debian):
 
 - Es necesario tener instalado Maxima 5.35.1: 
 
-`apt-get install maxima`
+`sudo apt-get install maxima`
 
 - Instalación de la libreria:
 
