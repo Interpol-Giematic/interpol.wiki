@@ -11,6 +11,7 @@ Instalación en Linux (Debian):
 - Instalación de la libreria:
 
 `sudo mkdir /usr/share/maxima/5.35.1/share/giematic/`
+
 `sudo cp interpol_giematic.mac /usr/share/maxima/5.35.1/share/giematic/`
 
 - A partir de ahora ya puedes cargar la libreria siempre que quieras ejecutando desde Maxima:
