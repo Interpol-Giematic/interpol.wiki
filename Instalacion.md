@@ -6,6 +6,7 @@
 sudo apt-get install maxima`
 
 - Instalación:
+
 **Linux:**
 
 1.- Descargar la libreria Giematic-interpol:
