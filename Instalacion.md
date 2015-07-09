@@ -1,17 +1,22 @@
-Instalación en Linux (Debian):
+* Instalación en Linux (Debian):
+********************************
 
-- Descargar la libreria Giematic-interpol:
+- Requisitos:
+-- Maxima instalado en el equipo (version 3.5.1 o superior):
+sudo apt-get install maxima`
+
+- Instalación:
+1.- Descargar la libreria Giematic-interpol:
 
 `wget -c https://github.com/Interpol-Giematic/interpol/blob/master/giematic/usr/share/maxima/5.35.1/share/giematic/interpol_giematic.mac`
 
-- Es necesario tener instalado Maxima 5.35.1: 
+- Copiar la libreria junto con la libreria nativa de maxima numeric:
 
-`sudo apt-get install maxima`
+sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 
-- Instalación de la libreria:
-
-`sudo cp interpol_giematic.mac /usr/share/maxima/5.35.1/share/numeric/`
-
-- A partir de ahora ya puedes cargar la libreria siempre que quieras ejecutando desde Maxima:
-
+* Cómo usar la libreria:
+************************
+1.- Desde maxima, carga la libreria:
 `load(interpol_giematic);`
+
+2.- Ya está cargada y puedes usar su impresionante funcionalidad!
