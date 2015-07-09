@@ -7,6 +7,7 @@ sudo apt-get install maxima`
 
 - Instalación:
 
+
 **Linux:**
 
 1.- Descargar la libreria Giematic-interpol:
@@ -17,6 +18,8 @@ sudo apt-get install maxima`
 
 sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 
+
+**Windows:**
 
 - Instalación (Windows):
 Copiar la librería interpol_giematic en `C:\ProgramFiles\Maxima-[versión]\share\maxima\[versión]\share\numeric`
