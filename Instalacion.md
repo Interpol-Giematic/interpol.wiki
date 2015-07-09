@@ -6,6 +6,7 @@
 sudo apt-get install maxima`
 
 - Instalación:
+-- Linux
 1.- Descargar la libreria Giematic-interpol:
 
 `wget -c https://github.com/Interpol-Giematic/interpol/blob/master/giematic/usr/share/maxima/5.35.1/share/giematic/interpol_giematic.mac`
