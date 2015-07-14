@@ -25,7 +25,14 @@ sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 
 2.- Descomprimir el fichero zip. Puedes encontrar la librería en `interpol-master / src / interpol_giematic.mac`
 
-3.- Copiar la librería interpol_giematic.mac en `C:\ProgramFiles\Maxima-[versión]\share\maxima\[versión]\share\numeric`
+3.- Copiar la librería interpol_giematic.mac en el directorio de Maxima. 
+Directorios predeterminados:
+**Windows(32 bits):**
+C:\Program Files\Maxima-[version]
+**Windows(64 bits):**
+C:\Program Files (x86)\Maxima-[version]
+
+Por ejemplo, `C:\Program Files (x86)\Maxima-[version]\share\maxima\[version]`
 
 Ejemplo, para la versión de maxima 5.31.2:
 `C:\ProgramFiles\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
