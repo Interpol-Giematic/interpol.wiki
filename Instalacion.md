@@ -31,20 +31,24 @@
 3.-Copiar la librería interpol_giematic.mac en el directorio de Maxima. 
 Directorios predeterminados:
 
-
-
+***
 **Windows(32 bits):**
 
 C:\Program Files\Maxima-[version]
+
+Sustituir [version] por el número de versión.
+Por ejemplo, para Maxima 5.31.2: 
+
+`C:\Program Files\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
 
 **Windows(64 bits):**
 
 C:\Program Files (x86)\Maxima-[version]
 
-Por ejemplo, `C:\Program Files (x86)\Maxima-[version]\share\maxima\[version]`
+Sustituir [version] por el número de versión.
+Por ejemplo, para Maxima 5.31.2: 
 
-Ejemplo, para la versión de maxima 5.31.2:
-`C:\ProgramFiles\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
+`C:\Program Files (x86)\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
 
 
 * Cómo usar la libreria:
@@ -55,4 +59,3 @@ Ejemplo, para la versión de maxima 5.31.2:
 `load(interpol_giematic);`
 
 2.-Todo listo para Interpolar!
-
