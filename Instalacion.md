@@ -20,7 +20,7 @@
 ********************************
 
 - Requisitos:
--- Disponer de Maxima instalado en el equipo. Por ejemplo [Descargar Maxima 5.31.2.](https://moodle.upm.es/titulaciones/oficiales/mod/url/view.php?id=475509)
+-- Disponer de Maxima instalado en el equipo. Nosotros hemos utilizado [Maxima 5.31.2].(https://moodle.upm.es/titulaciones/oficiales/mod/url/view.php?id=475509)
 
 
 1.- Descargar la libreria Giematic-interpol [[Link](https://github.com/Interpol-Giematic/interpol/archive/master.zip)]
