@@ -50,7 +50,8 @@ Ejemplo, para la versión de maxima 5.31.2:
 
 ************************
 
-1.- Una vez instalada, cargarla en maxima con el siguiente comando:
+1. Una vez instalada, cargarla en maxima con el siguiente comando:
 `load(interpol_giematic);`
 
-2.- Todo listo para Interpolar!
+2. Todo listo para Interpolar!
+
