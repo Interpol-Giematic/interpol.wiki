@@ -5,9 +5,9 @@
 -- Disponer de Maxima instalado en el equipo (versión 3.5.1 o superior):
 `sudo apt-get install maxima`
 
-- Instalación:
+* Instalación:
 
-1.- Descargar la libreria Giematic-interpol:
+1. 1.- Descargar la libreria Giematic-interpol:
 
 `wget -c https://github.com/Interpol-Giematic/interpol/blob/master/src/interpol_giematic.mac`
 
