@@ -7,11 +7,11 @@
 
 * Instalación:
 
-1. 1.- Descargar la libreria Giematic-interpol:
+1. Descargar la libreria Giematic-interpol:
 
 `wget -c https://github.com/Interpol-Giematic/interpol/blob/master/src/interpol_giematic.mac`
 
-2.- Copiar la libreria junto con la libreria nativa de maxima numeric:
+2. Copiar la libreria junto con la libreria nativa de maxima numeric:
 
 `sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 
@@ -24,11 +24,11 @@
 
 - Instalación:
 
-1.- Descargar la libreria [Giematic-interpol](https://github.com/Interpol-Giematic/interpol/archive/master.zip)
+1. Descargar la libreria [Giematic-interpol](https://github.com/Interpol-Giematic/interpol/archive/master.zip)
 
-2.- Descomprimir el fichero zip. Puedes encontrar la librería en `interpol-master / src / interpol_giematic.mac`
+2. Descomprimir el fichero zip. Puedes encontrar la librería en `interpol-master / src / interpol_giematic.mac`
 
-3.- Copiar la librería interpol_giematic.mac en el directorio de Maxima. 
+3. Copiar la librería interpol_giematic.mac en el directorio de Maxima. 
 Directorios predeterminados:
 
 
