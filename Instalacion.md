@@ -26,6 +26,7 @@ Copiar la librería interpol_giematic.mac en `C:\ProgramFiles\Maxima-[versión]\
 
 Ejemplo, para la versión de maxima 5.31.2:
 `C:\ProgramFiles\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
+
 * Cómo usar la libreria:
 ************************
 1.- Desde maxima, carga la libreria:
