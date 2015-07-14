@@ -28,7 +28,7 @@
 
 2.-Descomprimir el fichero zip. Puedes encontrar la librería en `interpol-master / src / interpol_giematic.mac`
 
-3.-Copiar la librería interpol_giematic.mac en el directorio de Maxima. 
+3.-Copiar la librería interpol_giematic.mac en `\maxima\<version>\share\numeric`, dentro del directorio de instalación Maxima. 
 Directorios predeterminados:
 
 ***
