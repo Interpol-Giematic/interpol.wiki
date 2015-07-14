@@ -36,7 +36,7 @@ Directorios predeterminados:
 
 `C:\Program Files\Maxima-<version>share\maxima\<version>\share\numeric`
 
-Sustituir <version> por el número de versión.
+Sustituir "<version>" por el número de versión.
 Por ejemplo, para Maxima 5.31.2: 
 
 `C:\Program Files\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
@@ -45,7 +45,7 @@ Por ejemplo, para Maxima 5.31.2:
 
 `C:\Program Files (x86)\Maxima-<version>share\maxima\<version>\share\numeric`
 
-Sustituir <version> por el número de versión.
+Sustituir "<version>" por el número de versión.
 Por ejemplo, para Maxima 5.31.2: 
 
 `C:\Program Files (x86)\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
