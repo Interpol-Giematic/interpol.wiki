@@ -33,7 +33,7 @@ Directorios predeterminados:
 
 
 
-**Windows(32 bits):
+**Windows(32 bits):**
 
 C:\Program Files\Maxima-[version]
 
