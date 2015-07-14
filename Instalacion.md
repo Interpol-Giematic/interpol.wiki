@@ -22,7 +22,7 @@
 - Requisitos:
 -- Disponer de Maxima instalado en el equipo. Nosotros hemos utilizado [Maxima 5.31.2](http://sourceforge.net/projects/maxima/files/Maxima-Windows/5.31.2-Windows/maxima-5.31.2.exe/download)
 
-1.- Descargar la libreria Giematic-interpol [[Link](https://github.com/Interpol-Giematic/interpol/archive/master.zip)]
+1.- Descargar la libreria [Giematic-interpol](https://github.com/Interpol-Giematic/interpol/archive/master.zip)
 
 2.- Descomprimir el fichero zip. Puedes encontrar la librería en `interpol-master / src / interpol_giematic.mac`
 
