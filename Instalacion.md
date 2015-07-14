@@ -1,4 +1,4 @@
-## * Instalación en Linux (Debian):
+### Instalación en Linux (Debian):
 ********************************
 
 - Requisitos:
@@ -6,9 +6,6 @@
 sudo apt-get install maxima`
 
 - Instalación:
-
-
-**Linux:**
 
 1.- Descargar la libreria Giematic-interpol:
 
@@ -19,7 +16,8 @@ sudo apt-get install maxima`
 sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 
 
-**Windows:**
+### Instalación en Windows:
+********************************
 
 1.- Descargar la libreria Giematic-interpol [[Link](https://github.com/Interpol-Giematic/interpol/archive/master.zip)]
 
