@@ -21,17 +21,21 @@ sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 
 **Windows:**
 
-- Instalación (Windows):
-Copiar la librería interpol_giematic.mac en `C:\ProgramFiles\Maxima-[versión]\share\maxima\[versión]\share\numeric`
+1.- Descargar la libreria Giematic-interpol [[Link](https://github.com/Interpol-Giematic/interpol/archive/master.zip)]
+
+2.- Descomprimir el .zip. Puedes encontrar la librería en `src / interpol_giematic.mac`
+
+3.- Copiar la librería interpol_giematic.mac en `C:\ProgramFiles\Maxima-**[versión]**\share\maxima\**[versión]**\share\numeric`
 
 Ejemplo, para la versión de maxima 5.31.2:
-`C:\ProgramFiles\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
+`C:\ProgramFiles\Maxima-**5.31.2**\share\maxima\**5.31.2**\share\numeric`
+
 
 * Cómo usar la libreria:
 
 ************************
 
-1.- Desde maxima, carga la libreria:
+1.- Una vez instalada, cargarla en maxima con el siguiente comando:
 `load(interpol_giematic);`
 
-2.- Ya está cargada y puedes usar su funcionalidad, awesome!!
+2.- Todo listo para Interpolar!
