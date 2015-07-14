@@ -29,7 +29,7 @@ sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 Directorios predeterminados:
 
 
-**Windows(32 bits):**
+### Windows(32 bits):
 
 C:\Program Files\Maxima-[version]
 
