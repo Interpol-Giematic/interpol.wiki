@@ -2,8 +2,8 @@
 ********************************
 
 - Requisitos:
--- Maxima instalado en el equipo (version 3.5.1 o superior):
-sudo apt-get install maxima`
+-- Disponer de Maxima instalado en el equipo (versión 3.5.1 o superior):
+`sudo apt-get install maxima`
 
 - Instalación:
 
@@ -11,13 +11,17 @@ sudo apt-get install maxima`
 
 `wget -c https://github.com/Interpol-Giematic/interpol/blob/master/src/interpol_giematic.mac`
 
-- Copiar la libreria junto con la libreria nativa de maxima numeric:
+2.- Copiar la libreria junto con la libreria nativa de maxima numeric:
 
-sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
+`sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 
 
 ### Instalación en Windows:
 ********************************
+
+- Requisitos:
+-- Disponer de Maxima instalado en el equipo. Por ejemplo [Descargar Maxima 5.31.2.](https://moodle.upm.es/titulaciones/oficiales/mod/url/view.php?id=475509)
+
 
 1.- Descargar la libreria Giematic-interpol [[Link](https://github.com/Interpol-Giematic/interpol/archive/master.zip)]
 
