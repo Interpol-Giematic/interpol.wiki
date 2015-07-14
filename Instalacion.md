@@ -23,7 +23,7 @@ sudo cp interpol_giematic.mac /usr/share/maxima/<version>/share/numeric/`
 
 1.- Descargar la libreria Giematic-interpol [[Link](https://github.com/Interpol-Giematic/interpol/archive/master.zip)]
 
-2.- Descomprimir el .zip. Puedes encontrar la librería en `src / interpol_giematic.mac`
+2.- Descomprimir el fichero zip. Puedes encontrar la librería en `src / interpol_giematic.mac`
 
 3.- Copiar la librería interpol_giematic.mac en `C:\ProgramFiles\Maxima-[versión]\share\maxima\[versión]\share\numeric`
 
