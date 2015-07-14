@@ -51,7 +51,9 @@ Por ejemplo, para Maxima 5.31.2:
 `C:\Program Files (x86)\Maxima-5.31.2\share\maxima\5.31.2\share\numeric`
 
 
-* Cómo usar la libreria:
+
+
+## Cómo usar la libreria:
 
 ************************
 
