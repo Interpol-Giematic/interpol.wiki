@@ -1,4 +1,4 @@
-# * Instalación en Linux (Debian):
+## * Instalación en Linux (Debian):
 ********************************
 
 - Requisitos:
