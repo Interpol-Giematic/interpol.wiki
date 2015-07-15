@@ -34,7 +34,7 @@ Directorios predeterminados:
 ***
 **Windows(32 bits):**
 
-`C:\Program Files\Maxima-<version>share\maxima\<version>\share\numeric`
+`C:\Program Files\Maxima-<version>\share\maxima\<version>\share\numeric`
 
 Por ejemplo, para Maxima 5.31.2: 
 
@@ -42,7 +42,7 @@ Por ejemplo, para Maxima 5.31.2:
 
 **Windows(64 bits):**
 
-`C:\Program Files (x86)\Maxima-<version>share\maxima\<version>\share\numeric`
+`C:\Program Files (x86)\Maxima-<version>\share\maxima\<version>\share\numeric`
 
 Por ejemplo, para Maxima 5.31.2: 
 
